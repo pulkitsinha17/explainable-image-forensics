@@ -323,7 +323,7 @@ This enables users to investigate suspicious image regions rather than relying o
 
 A modern landing page introducing PIXENTRA's explainable forensic capabilities, with an interactive image comparison and overview of the platform.
 
-![Landing Page](public/screenshots/landing.webp)
+![Landing Page](public/screenshots/landing.webp.png)
 
 ---
 
@@ -331,7 +331,7 @@ A modern landing page introducing PIXENTRA's explainable forensic capabilities, 
 
 A personalized dashboard featuring total analyses, monthly usage, manipulation detection statistics, average forensic scores, and analysis activity.
 
-![Dashboard](public/screenshots/dashboard.webp)
+![Dashboard](public/screenshots/dashboard.webp.png)
 
 ---
 
@@ -339,7 +339,7 @@ A personalized dashboard featuring total analyses, monthly usage, manipulation d
 
 Interactive forensic analysis featuring pixel-level localization, manipulation scores, prediction certainty, authenticity scores, suspicious region area, multi-evidence breakdown, and explainable forensic assessments.
 
-![Analysis Results](public/screenshots/analysis.webp)
+![Analysis Results](public/screenshots/analysis.webp.png)
 
 ---
 
@@ -347,7 +347,7 @@ Interactive forensic analysis featuring pixel-level localization, manipulation s
 
 Automatically generated forensic PDF reports containing analysis summaries, original images, localization heatmaps, evidence breakdowns, image metadata, and scientific interpretation notes.
 
-![Forensic Report](public/screenshots/report.webp)
+![Forensic Report](public/screenshots/report.webp.png)
 
 ---
 
